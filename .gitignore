@@ -1,0 +1,54 @@
+# ===== Terraform =====
+# Local .terraform directories
+**/.terraform/*
+
+# .tfstate files (contiennent parfois des infos sensibles / IDs de ressources)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Variables files qui peuvent contenir des secrets
+*.tfvars
+*.tfvars.json
+!example.tfvars
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration
+.terraformrc
+terraform.rc
+
+# Lock file (optionnel : certains préfèrent le committer pour la reproductibilité,
+# décommente la ligne suivante si tu veux l'ignorer)
+# .terraform.lock.hcl
+
+# ===== AWS / Credentials =====
+.aws/
+*.pem
+*.key
+credentials
+aws-credentials*
+
+# ===== Python (si tu utilises boto3) =====
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# ===== OS / Editeur =====
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# ===== Logs locaux =====
+*.log
